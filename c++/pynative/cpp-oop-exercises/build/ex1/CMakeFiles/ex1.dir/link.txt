@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/ex1.dir/link.d CMakeFiles/ex1.dir/main.cpp.o CMakeFiles/ex1.dir/Rectangle.cpp.o -o ex1

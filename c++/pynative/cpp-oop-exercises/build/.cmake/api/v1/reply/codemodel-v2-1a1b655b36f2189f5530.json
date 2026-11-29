@@ -1,0 +1,124 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : [],
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"jsonFile" : "directory-.-9ad1a58d4644cf6543fa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "ex1",
+					"jsonFile" : "directory-ex1-b0f71b69749d92f51182.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "ex1",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "ex2",
+					"jsonFile" : "directory-ex2-2e32ccaadea19ba71155.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 2,
+					"source" : "ex2",
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CppOopExercises"
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "CppExercises",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2
+					],
+					"name" : "CppExercises",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "ex1::@a1cba6c0076c0e3e5cd5",
+					"jsonFile" : "target-ex1-cf38e94d192f2975c193.json",
+					"name" : "ex1",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "ex2::@90cc7eabafb06eba8af5",
+					"jsonFile" : "target-ex2-330704d6f7439b30e1f6.json",
+					"name" : "ex2",
+					"projectIndex" : 2
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build",
+		"source" : "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}
