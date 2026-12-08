@@ -40,7 +40,7 @@
 			"compileCommandFragments" : 
 			[
 				{
-					"fragment" : "-std=c++17"
+					"fragment" : "-g -std=c++17"
 				}
 			],
 			"language" : "CXX",
@@ -62,6 +62,13 @@
 	"id" : "ex2::@90cc7eabafb06eba8af5",
 	"link" : 
 	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-g",
+				"role" : "flags"
+			}
+		],
 		"language" : "CXX"
 	},
 	"name" : "ex2",

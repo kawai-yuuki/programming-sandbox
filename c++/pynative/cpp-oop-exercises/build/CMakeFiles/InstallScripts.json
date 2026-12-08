@@ -3,7 +3,9 @@
 	[
 		"/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/cmake_install.cmake",
 		"/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex1/cmake_install.cmake",
-		"/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex2/cmake_install.cmake"
+		"/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex2/cmake_install.cmake",
+		"/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex3/cmake_install.cmake",
+		"/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex4/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

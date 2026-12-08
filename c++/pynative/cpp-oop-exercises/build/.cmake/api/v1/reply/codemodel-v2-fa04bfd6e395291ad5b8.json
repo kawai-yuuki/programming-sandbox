@@ -10,9 +10,11 @@
 					"childIndexes" : 
 					[
 						1,
-						2
+						2,
+						3,
+						4
 					],
-					"jsonFile" : "directory-.-9ad1a58d4644cf6543fa.json",
+					"jsonFile" : "directory-.-Debug-9ad1a58d4644cf6543fa.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.10"
@@ -22,7 +24,7 @@
 				},
 				{
 					"build" : "ex1",
-					"jsonFile" : "directory-ex1-b0f71b69749d92f51182.json",
+					"jsonFile" : "directory-ex1-Debug-b0f71b69749d92f51182.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.10"
@@ -37,7 +39,7 @@
 				},
 				{
 					"build" : "ex2",
-					"jsonFile" : "directory-ex2-2e32ccaadea19ba71155.json",
+					"jsonFile" : "directory-ex2-Debug-2e32ccaadea19ba71155.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.10"
@@ -49,16 +51,48 @@
 					[
 						1
 					]
+				},
+				{
+					"build" : "ex3",
+					"jsonFile" : "directory-ex3-Debug-ef8f05f604e7327459be.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 3,
+					"source" : "ex3",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "ex4",
+					"jsonFile" : "directory-ex4-Debug-767d54a9bf9f7f47ecc5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 4,
+					"source" : "ex4",
+					"targetIndexes" : 
+					[
+						3
+					]
 				}
 			],
-			"name" : "",
+			"name" : "Debug",
 			"projects" : 
 			[
 				{
 					"childIndexes" : 
 					[
 						1,
-						2
+						2,
+						3,
+						4
 					],
 					"directoryIndexes" : 
 					[
@@ -89,6 +123,30 @@
 					[
 						1
 					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						3
+					],
+					"name" : "CppExercises",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						4
+					],
+					"name" : "CppExercises",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						3
+					]
 				}
 			],
 			"targets" : 
@@ -96,16 +154,30 @@
 				{
 					"directoryIndex" : 1,
 					"id" : "ex1::@a1cba6c0076c0e3e5cd5",
-					"jsonFile" : "target-ex1-cf38e94d192f2975c193.json",
+					"jsonFile" : "target-ex1-Debug-320ccf173967cae4f372.json",
 					"name" : "ex1",
 					"projectIndex" : 1
 				},
 				{
 					"directoryIndex" : 2,
 					"id" : "ex2::@90cc7eabafb06eba8af5",
-					"jsonFile" : "target-ex2-330704d6f7439b30e1f6.json",
+					"jsonFile" : "target-ex2-Debug-4aedffd423911d7d85e6.json",
 					"name" : "ex2",
 					"projectIndex" : 2
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "ex3::@72ee8839e4d8e89b02ff",
+					"jsonFile" : "target-ex3-Debug-4a603de4a109ce804355.json",
+					"name" : "ex3",
+					"projectIndex" : 3
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "ex4::@23ce2bd2cec6375b0e52",
+					"jsonFile" : "target-ex4-Debug-22536bcaaddffdebdd91.json",
+					"name" : "ex4",
+					"projectIndex" : 4
 				}
 			]
 		}

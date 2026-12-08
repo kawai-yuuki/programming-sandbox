@@ -142,6 +142,32 @@ ex2/fast:
 	$(MAKE) $(MAKESILENT) -f ex2/CMakeFiles/ex2.dir/build.make ex2/CMakeFiles/ex2.dir/build
 .PHONY : ex2/fast
 
+#=============================================================================
+# Target rules for targets named ex3
+
+# Build rule for target.
+ex3: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ex3
+.PHONY : ex3
+
+# fast build rule for target.
+ex3/fast:
+	$(MAKE) $(MAKESILENT) -f ex3/CMakeFiles/ex3.dir/build.make ex3/CMakeFiles/ex3.dir/build
+.PHONY : ex3/fast
+
+#=============================================================================
+# Target rules for targets named ex4
+
+# Build rule for target.
+ex4: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ex4
+.PHONY : ex4
+
+# fast build rule for target.
+ex4/fast:
+	$(MAKE) $(MAKESILENT) -f ex4/CMakeFiles/ex4.dir/build.make ex4/CMakeFiles/ex4.dir/build
+.PHONY : ex4/fast
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -152,6 +178,8 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... ex1"
 	@echo "... ex2"
+	@echo "... ex3"
+	@echo "... ex4"
 .PHONY : help
 
 

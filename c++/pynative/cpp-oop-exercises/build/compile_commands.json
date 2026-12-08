@@ -1,0 +1,50 @@
+[
+{
+  "directory": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex1",
+  "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex1.dir/main.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex1/main.cpp",
+  "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex1/main.cpp",
+  "output": "ex1/CMakeFiles/ex1.dir/main.cpp.o"
+},
+{
+  "directory": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex1",
+  "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex1.dir/Rectangle.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex1/Rectangle.cpp",
+  "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex1/Rectangle.cpp",
+  "output": "ex1/CMakeFiles/ex1.dir/Rectangle.cpp.o"
+},
+{
+  "directory": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex2",
+  "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex2.dir/main.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex2/main.cpp",
+  "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex2/main.cpp",
+  "output": "ex2/CMakeFiles/ex2.dir/main.cpp.o"
+},
+{
+  "directory": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex2",
+  "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex2.dir/Car.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex2/Car.cpp",
+  "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex2/Car.cpp",
+  "output": "ex2/CMakeFiles/ex2.dir/Car.cpp.o"
+},
+{
+  "directory": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex3",
+  "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex3.dir/main.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex3/main.cpp",
+  "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex3/main.cpp",
+  "output": "ex3/CMakeFiles/ex3.dir/main.cpp.o"
+},
+{
+  "directory": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex3",
+  "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex3.dir/book.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex3/book.cpp",
+  "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex3/book.cpp",
+  "output": "ex3/CMakeFiles/ex3.dir/book.cpp.o"
+},
+{
+  "directory": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex4",
+  "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex4.dir/main.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex4/main.cpp",
+  "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex4/main.cpp",
+  "output": "ex4/CMakeFiles/ex4.dir/main.cpp.o"
+},
+{
+  "directory": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex4",
+  "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex4.dir/circle.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex4/circle.cpp",
+  "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex4/circle.cpp",
+  "output": "ex4/CMakeFiles/ex4.dir/circle.cpp.o"
+}
+]
