@@ -12,7 +12,8 @@
 						1,
 						2,
 						3,
-						4
+						4,
+						5
 					],
 					"jsonFile" : "directory-.-Debug-9ad1a58d4644cf6543fa.json",
 					"minimumCMakeVersion" : 
@@ -81,6 +82,21 @@
 					[
 						3
 					]
+				},
+				{
+					"build" : "ex5",
+					"jsonFile" : "directory-ex5-Debug-747497408118d2a6ac98.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 5,
+					"source" : "ex5",
+					"targetIndexes" : 
+					[
+						4
+					]
 				}
 			],
 			"name" : "Debug",
@@ -92,7 +108,8 @@
 						1,
 						2,
 						3,
-						4
+						4,
+						5
 					],
 					"directoryIndexes" : 
 					[
@@ -147,6 +164,18 @@
 					[
 						3
 					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						5
+					],
+					"name" : "CppExercises",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						4
+					]
 				}
 			],
 			"targets" : 
@@ -178,6 +207,13 @@
 					"jsonFile" : "target-ex4-Debug-22536bcaaddffdebdd91.json",
 					"name" : "ex4",
 					"projectIndex" : 4
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "ex5::@19af34f5c2fe92570fd2",
+					"jsonFile" : "target-ex5-Debug-7baaaddea0309bcb8a3f.json",
+					"name" : "ex5",
+					"projectIndex" : 5
 				}
 			]
 		}

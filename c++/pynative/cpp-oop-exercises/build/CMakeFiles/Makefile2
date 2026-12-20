@@ -67,6 +67,7 @@ all: ex1/all
 all: ex2/all
 all: ex3/all
 all: ex4/all
+all: ex5/all
 .PHONY : all
 
 # The main recursive "codegen" target.
@@ -74,6 +75,7 @@ codegen: ex1/codegen
 codegen: ex2/codegen
 codegen: ex3/codegen
 codegen: ex4/codegen
+codegen: ex5/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -81,6 +83,7 @@ preinstall: ex1/preinstall
 preinstall: ex2/preinstall
 preinstall: ex3/preinstall
 preinstall: ex4/preinstall
+preinstall: ex5/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
@@ -88,6 +91,7 @@ clean: ex1/clean
 clean: ex2/clean
 clean: ex3/clean
 clean: ex4/clean
+clean: ex5/clean
 .PHONY : clean
 
 #=============================================================================
@@ -165,6 +169,25 @@ ex4/preinstall:
 # Recursive "clean" directory target.
 ex4/clean: ex4/CMakeFiles/ex4.dir/clean
 .PHONY : ex4/clean
+
+#=============================================================================
+# Directory level rules for directory ex5
+
+# Recursive "all" directory target.
+ex5/all: ex5/CMakeFiles/ex5.dir/all
+.PHONY : ex5/all
+
+# Recursive "codegen" directory target.
+ex5/codegen: ex5/CMakeFiles/ex5.dir/codegen
+.PHONY : ex5/codegen
+
+# Recursive "preinstall" directory target.
+ex5/preinstall:
+.PHONY : ex5/preinstall
+
+# Recursive "clean" directory target.
+ex5/clean: ex5/CMakeFiles/ex5.dir/clean
+.PHONY : ex5/clean
 
 #=============================================================================
 # Target rules for target ex1/CMakeFiles/ex1.dir
@@ -293,6 +316,38 @@ ex4/CMakeFiles/ex4.dir/codegen:
 ex4/CMakeFiles/ex4.dir/clean:
 	$(MAKE) $(MAKESILENT) -f ex4/CMakeFiles/ex4.dir/build.make ex4/CMakeFiles/ex4.dir/clean
 .PHONY : ex4/CMakeFiles/ex4.dir/clean
+
+#=============================================================================
+# Target rules for target ex5/CMakeFiles/ex5.dir
+
+# All Build rule for target.
+ex5/CMakeFiles/ex5.dir/all:
+	$(MAKE) $(MAKESILENT) -f ex5/CMakeFiles/ex5.dir/build.make ex5/CMakeFiles/ex5.dir/depend
+	$(MAKE) $(MAKESILENT) -f ex5/CMakeFiles/ex5.dir/build.make ex5/CMakeFiles/ex5.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/CMakeFiles --progress-num=13,14,15 "Built target ex5"
+.PHONY : ex5/CMakeFiles/ex5.dir/all
+
+# Build rule for subdir invocation for target.
+ex5/CMakeFiles/ex5.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/CMakeFiles 3
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ex5/CMakeFiles/ex5.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/CMakeFiles 0
+.PHONY : ex5/CMakeFiles/ex5.dir/rule
+
+# Convenience name for target.
+ex5: ex5/CMakeFiles/ex5.dir/rule
+.PHONY : ex5
+
+# codegen rule for target.
+ex5/CMakeFiles/ex5.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f ex5/CMakeFiles/ex5.dir/build.make ex5/CMakeFiles/ex5.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/CMakeFiles --progress-num=13,14,15 "Finished codegen for target ex5"
+.PHONY : ex5/CMakeFiles/ex5.dir/codegen
+
+# clean rule for target.
+ex5/CMakeFiles/ex5.dir/clean:
+	$(MAKE) $(MAKESILENT) -f ex5/CMakeFiles/ex5.dir/build.make ex5/CMakeFiles/ex5.dir/clean
+.PHONY : ex5/CMakeFiles/ex5.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

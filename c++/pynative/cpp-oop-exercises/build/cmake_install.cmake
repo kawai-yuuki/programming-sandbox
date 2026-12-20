@@ -48,6 +48,7 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   include("/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex2/cmake_install.cmake")
   include("/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex3/cmake_install.cmake")
   include("/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex4/cmake_install.cmake")
+  include("/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex5/cmake_install.cmake")
 
 endif()
 

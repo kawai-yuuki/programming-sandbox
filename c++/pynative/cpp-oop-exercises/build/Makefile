@@ -168,6 +168,19 @@ ex4/fast:
 	$(MAKE) $(MAKESILENT) -f ex4/CMakeFiles/ex4.dir/build.make ex4/CMakeFiles/ex4.dir/build
 .PHONY : ex4/fast
 
+#=============================================================================
+# Target rules for targets named ex5
+
+# Build rule for target.
+ex5: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ex5
+.PHONY : ex5
+
+# fast build rule for target.
+ex5/fast:
+	$(MAKE) $(MAKESILENT) -f ex5/CMakeFiles/ex5.dir/build.make ex5/CMakeFiles/ex5.dir/build
+.PHONY : ex5/fast
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -180,6 +193,7 @@ help:
 	@echo "... ex2"
 	@echo "... ex3"
 	@echo "... ex4"
+	@echo "... ex5"
 .PHONY : help
 
 

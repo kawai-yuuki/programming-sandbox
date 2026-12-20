@@ -12,3 +12,6 @@
 /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex4/CMakeFiles/ex4.dir
 /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex4/CMakeFiles/edit_cache.dir
 /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex4/CMakeFiles/rebuild_cache.dir
+/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex5/CMakeFiles/ex5.dir
+/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex5/CMakeFiles/edit_cache.dir
+/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex5/CMakeFiles/rebuild_cache.dir

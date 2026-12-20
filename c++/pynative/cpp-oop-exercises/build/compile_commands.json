@@ -46,5 +46,17 @@
   "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex4.dir/circle.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex4/circle.cpp",
   "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex4/circle.cpp",
   "output": "ex4/CMakeFiles/ex4.dir/circle.cpp.o"
+},
+{
+  "directory": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex5",
+  "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex5.dir/main.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex5/main.cpp",
+  "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex5/main.cpp",
+  "output": "ex5/CMakeFiles/ex5.dir/main.cpp.o"
+},
+{
+  "directory": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/build/ex5",
+  "command": "/usr/bin/c++   -g -std=c++17 -o CMakeFiles/ex5.dir/Rectangle.cpp.o -c /home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex5/Rectangle.cpp",
+  "file": "/home/yukikawai/programming-sandbox/c++/pynative/cpp-oop-exercises/ex5/Rectangle.cpp",
+  "output": "ex5/CMakeFiles/ex5.dir/Rectangle.cpp.o"
 }
 ]
