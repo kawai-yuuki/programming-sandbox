@@ -1,1 +1,0 @@
-/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/ex5.dir/link.d CMakeFiles/ex5.dir/main.cpp.o CMakeFiles/ex5.dir/Rectangle.cpp.o -o ex5
